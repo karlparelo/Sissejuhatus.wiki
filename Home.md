@@ -5,6 +5,9 @@ Tiimiliikmed: Karl Parelo & Raner Lebbin
 Tööjaotus oli võrdne.
 
 Väga suuri raskuseid ei esinenud, kuid kuna javascript oli mõlemale uus, siis sellega ole natuke pusimist.
+
 Mida õppisime?
+
 (Raner) Mina õppisin js süntaksit ning arendasin olemasolevaid oskuseid html-i ja css-ga.
+
 (Karl)
