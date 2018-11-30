@@ -1,4 +1,4 @@
-Veebilehe teema on Steve Buscemi, kes on Ameerikast pärit näitleja ning mänginud paljudes suurtes hittides (ja muidu tore mees). Veebilehel on lühike kirjeldus Buscemist endast, filmograafia tema tuntumatest filmidest ning galerii ilusate piltidega.
+Veebilehe teema on Steve Buscemi, kes on Ameerikast pärit näitleja ning mänginud paljudes suurtes hittides (ja muidu tore mees). Veebilehel on lühike kirjeldus Buscemist endast, filmograafia tema tuntumatest filmidest ning galerii ilusate piltidega(ja mõne naljaga).
 
 Tiimiliikmed: Karl Parelo & Raner Lebbin
 
