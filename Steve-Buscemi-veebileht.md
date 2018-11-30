@@ -10,4 +10,4 @@ Mida õppisime?
 
 (Raner) Mina õppisin js süntaksit ning arendasin olemasolevaid oskuseid html-i ja css-ga.
 
-(Karl)
+(Karl) Õppisin ara kuidas structurida htmli ja cssi ja kuidas nende faile eraldada. Lisaks aitas projekt giti commande paremini mõista ja rakendada. Enne oli paris segane miks ja kuidas kasuta giti aga nüüd on näha et paris kauslik. 
